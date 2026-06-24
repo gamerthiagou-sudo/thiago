@@ -7,7 +7,7 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'Gamer Tech - Monte Seu Setup dos Sonhos',
+  title: 'Inova Digital - Monte Seu Setup dos Sonhos',
   description: 'Produtos gamers com ofertas exclusivas, qualidade premium e envio rápido. Controles, headsets, teclados e muito mais!',
   generator: 'v0.app',
   icons: {
